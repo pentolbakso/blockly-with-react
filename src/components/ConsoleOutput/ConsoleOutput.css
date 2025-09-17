@@ -1,0 +1,88 @@
+.console-output {
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  height: 300px;
+}
+
+.console-header {
+  background: #f5f5f5;
+  padding: 12px 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.console-header h3 {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 600;
+  color: #333;
+}
+
+.clear-btn {
+  background: #f44336;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 12px;
+  transition: background 0.2s;
+}
+
+.clear-btn:hover {
+  background: #d32f2f;
+}
+
+.console-content {
+  flex: 1;
+  overflow-y: auto;
+  background: #1e1e1e;
+  padding: 12px;
+  font-family: "Monaco", "Courier New", monospace;
+  font-size: 13px;
+}
+
+.console-empty {
+  color: #666;
+  font-style: italic;
+}
+
+.console-message {
+  margin-bottom: 8px;
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.console-timestamp {
+  color: #888;
+  font-size: 11px;
+  min-width: 80px;
+}
+
+.console-text {
+  flex: 1;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+}
+
+.console-log .console-text {
+  color: #d4d4d4;
+}
+
+.console-error .console-text {
+  color: #ff6b6b;
+}
+
+.console-warn .console-text {
+  color: #ffd43b;
+}
+
+.console-info .console-text {
+  color: #4dabf7;
+}
